@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cuando tengan dominio propio, agregar:
+# Sitemap: https://www.freshclass.co/sitemap.xml
